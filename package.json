@@ -1,0 +1,12 @@
+{
+  "name": "golden-gate-bay",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "start": "node build.js --serve",
+    "test": "npm run build && node test.js"
+  },
+  "dependencies": { "three": "0.187.0" },
+  "devDependencies": { "esbuild": "0.28.2", "playwright": "1.65.2" }
+}

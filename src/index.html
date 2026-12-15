@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>金门大桥 Golden Gate Bridge</title>
+  <style>/* styles */</style>
+</head>
+<body>
+  <canvas id="scene" tabindex="0" aria-label="金门大桥三维场景，拖动或按方向键旋转，滚轮或加减键缩放"></canvas>
+  <header>
+    <div class="identity">
+      <svg class="logo" viewBox="0 0 68 48" fill="none" stroke="currentColor">
+        <path d="M1 35h66M17 43V5m5 38V5m24 38V5m5 38V5" stroke-width="3"/>
+        <path d="M17 9h5m-5 8h5m-5 8h5M46 9h5m-5 8h5m-5 8h5M1 29Q10 27 17 8M22 8q12 38 24 0m5 0q7 19 16 21" stroke-width="2.3"/>
+        <path d="M7 26v9m5-14v14m15-14v14m5-8v8m5-8v8m5-14v14m14-14v14m5-9v9" stroke-width="1.25"/>
+      </svg>
+      <div><h1>金门大桥</h1><span>Golden Gate Bridge</span></div>
+    </div>
+    <div class="actions">
+      <button id="play" aria-label="暂停动画" title="暂停动画"><i data-icon="pause"></i></button>
+      <button id="home" aria-label="复位镜头" title="复位镜头"><i data-icon="reset"></i></button>
+      <button id="full" aria-label="进入全屏" title="进入全屏"><i data-icon="expand"></i></button>
+    </div>
+  </header>
+  <div class="dock">
+    <div class="tips"><i data-icon="drag"></i>拖动旋转<span></span><i data-icon="mouse"></i>滚轮缩放</div>
+    <section aria-label="场景控制">
+      <div class="views">
+        <button id="camera" aria-expanded="false" aria-controls="presets"><i data-icon="camera"></i><span>全景视角</span><i data-icon="down"></i></button>
+        <div id="presets" hidden>
+          <button aria-pressed="true">全景视角</button>
+          <button>桥塔近景</button>
+          <button>桥面视角</button>
+          <button>海上视角</button>
+          <button>高空俯瞰</button>
+        </div>
+      </div>
+      <div class="daylight" role="group" aria-label="昼夜">
+        <button id="sun" aria-pressed="true" title="白天" aria-label="白天"><i data-icon="sun"></i></button>
+        <button id="moon" aria-pressed="false" title="夜晚" aria-label="夜晚"><i data-icon="moon"></i></button>
+      </div>
+      <label><span><i data-icon="fog"></i>海雾</span><output></output>
+        <input id="fog" type="range" aria-label="海雾" value="12"></label>
+      <label><span><i data-icon="car"></i>车流</span><output></output>
+        <input id="cars" type="range" aria-label="车流" value="58"></label>
+      <label><span><i data-icon="zoom"></i>镜头距离</span><output></output>
+        <input id="distance" type="range" aria-label="镜头距离" value="50"></label>
+    </section>
+  </div>
+  <div id="error" role="alert" hidden>无法启动 3D 场景，请使用支持 WebGL 2 的浏览器并开启硬件加速。</div>
+  <script>/* app */</script>
+</body>
+</html>
