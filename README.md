@@ -1,5 +1,7 @@
 # 金门大桥 Golden Gate Bridge
 
+[在线探索金门大桥](https://itjun.github.io/golden-gate-bridge/)
+
 用 Three.js 实时绘制的金门大桥和旧金山湾。可以切换全景、桥塔、桥面、海上和高空五个机位，观察车流、船尾浪花和桥在水中的倒影。
 
 ## 运行截图
