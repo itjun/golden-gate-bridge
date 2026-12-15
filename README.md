@@ -2,6 +2,16 @@
 
 用 Three.js 实时绘制的金门大桥和旧金山湾。可以切换全景、桥塔、桥面、海上和高空五个机位，观察车流、船尾浪花和桥在水中的倒影。
 
+## 运行截图
+
+以下截图来自 Apple M4 Mac 上的 Chrome 浏览器，尺寸为 1440 × 900。
+
+![白天的金门大桥全景，桥下的船只在海湾中留下白色尾浪](docs/screenshots/panorama.png)
+
+| 夜间全景 | 桥面视角 |
+| --- | --- |
+| ![桥塔和缆索灯光映在水面上，远处是旧金山夜景](docs/screenshots/night.png) | ![从桥面看双向车流穿过桥塔](docs/screenshots/roadway.png) |
+
 ## 本地运行
 
 需要 Node.js、npm 和支持 WebGL 2 的浏览器。
